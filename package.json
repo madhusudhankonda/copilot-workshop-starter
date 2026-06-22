@@ -1,0 +1,29 @@
+{
+  "name": "copilot-workshop-starter",
+  "version": "1.0.0",
+  "description": "Starter repo for the GitHub Copilot live workshop — Coding Assistants for Developers",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "test:watch": "npm test -- --watch"
+  },
+  "keywords": [
+    "github-copilot",
+    "workshop",
+    "coding-assistants"
+  ],
+  "author": "Madhusudhan Konda",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
